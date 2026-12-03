@@ -2,7 +2,7 @@
 
 # Ramya Vengadesan
 
-**Python Full Stack Developer &nbsp;|&nbsp; Technical Trainer &nbsp;|&nbsp; Data Analytics**
+**Python Full Stack Developer &nbsp;|&nbsp; Technical Trainer &nbsp;|&nbsp; Data Analytics &nbsp;|&nbsp; Digital Marketing**
 
 Puducherry, India
 
