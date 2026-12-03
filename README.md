@@ -25,42 +25,35 @@ Python Full Stack Developer and Associate Technical Development Trainer with han
 
 ## Technical Skills
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-0B1F17?style=flat-square&logo=python&logoColor=D4AF37)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1F17?style=flat-square&logo=javascript&logoColor=D4AF37)
-![Java](https://img.shields.io/badge/Java-0B1F17?style=flat-square&logo=openjdk&logoColor=D4AF37)
-![C](https://img.shields.io/badge/C-0B1F17?style=flat-square&logo=c&logoColor=D4AF37)
-![C++](https://img.shields.io/badge/C++-0B1F17?style=flat-square&logo=cplusplus&logoColor=D4AF37)
-![SQL](https://img.shields.io/badge/SQL-0B1F17?style=flat-square&logo=postgresql&logoColor=D4AF37)
-
-**Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-0B1F17?style=flat-square&logo=html5&logoColor=D4AF37)
-![CSS3](https://img.shields.io/badge/CSS3-0B1F17?style=flat-square&logo=css3&logoColor=D4AF37)
-![React](https://img.shields.io/badge/React-0B1F17?style=flat-square&logo=react&logoColor=D4AF37)
-![Angular](https://img.shields.io/badge/Angular-0B1F17?style=flat-square&logo=angular&logoColor=D4AF37)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0B1F17?style=flat-square&logo=bootstrap&logoColor=D4AF37)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1F17?style=flat-square&logo=tailwindcss&logoColor=D4AF37)
-
-**Backend and Database**
-![FastAPI](https://img.shields.io/badge/FastAPI-0B1F17?style=flat-square&logo=fastapi&logoColor=D4AF37)
-![Flask](https://img.shields.io/badge/Flask-0B1F17?style=flat-square&logo=flask&logoColor=D4AF37)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0B1F17?style=flat-square&logo=postman&logoColor=D4AF37)
-![MySQL](https://img.shields.io/badge/MySQL-0B1F17?style=flat-square&logo=mysql&logoColor=D4AF37)
-
-**Data Analytics and ML**
-![Pandas](https://img.shields.io/badge/Pandas-0B1F17?style=flat-square&logo=pandas&logoColor=D4AF37)
-![NumPy](https://img.shields.io/badge/NumPy-0B1F17?style=flat-square&logo=numpy&logoColor=D4AF37)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0B1F17?style=flat-square&logo=scikitlearn&logoColor=D4AF37)
-![Power BI](https://img.shields.io/badge/Power_BI-0B1F17?style=flat-square&logo=powerbi&logoColor=D4AF37)
-![Tableau](https://img.shields.io/badge/Tableau-0B1F17?style=flat-square&logo=tableau&logoColor=D4AF37)
-![Excel](https://img.shields.io/badge/Excel-0B1F17?style=flat-square&logo=microsoftexcel&logoColor=D4AF37)
-
-**Tools**
-![Git](https://img.shields.io/badge/Git-0B1F17?style=flat-square&logo=git&logoColor=D4AF37)
-![GitHub](https://img.shields.io/badge/GitHub-0B1F17?style=flat-square&logo=github&logoColor=D4AF37)
-![VS Code](https://img.shields.io/badge/VS_Code-0B1F17?style=flat-square&logo=visualstudiocode&logoColor=D4AF37)
-![Postman](https://img.shields.io/badge/Postman-0B1F17?style=flat-square&logo=postman&logoColor=D4AF37)
-![WordPress](https://img.shields.io/badge/WordPress-0B1F17?style=flat-square&logo=wordpress&logoColor=D4AF37)
+<table>
+<tr>
+<td width="170"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,js,java,c,cpp&theme=dark" alt="Python, JavaScript, Java, C, C++" /></td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,react,angular,bootstrap,tailwind&theme=dark" alt="HTML, CSS, React, Angular, Bootstrap, Tailwind" /></td>
+</tr>
+<tr>
+<td><b>Backend and Database</b></td>
+<td><img src="https://skillicons.dev/icons?i=fastapi,flask,mysql&theme=dark" alt="FastAPI, Flask, MySQL" /></td>
+</tr>
+<tr>
+<td><b>Data Analytics and ML</b></td>
+<td>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&labelColor=150458&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&labelColor=013243&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&labelColor=F7931E&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Power_BI-B8860B?style=for-the-badge&labelColor=B8860B" height="28" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&labelColor=E97627&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&labelColor=217346&logoColor=white" height="28" />
+</td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,wordpress&theme=dark" alt="Git, GitHub, VS Code, Postman, WordPress" /></td>
+</tr>
+</table>
 
 ## Selected Projects
 
