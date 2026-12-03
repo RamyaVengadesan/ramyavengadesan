@@ -1,109 +1,197 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0D1117,100:3B434C&text=RAMYA%20VENGADESAN&fontColor=F0F6FC&fontSize=38&fontAlignY=45&desc=Python%20Full%20Stack%20Developer%20%C2%B7%20Technical%20Trainer&descColor=C9D1D9&descSize=16&descAlignY=70" alt="Ramya Vengadesan" width="100%" />
+# Ramya Vengadesan
 
-Puducherry, India &nbsp;|&nbsp; [ramyavengadesan016@gmail.com](mailto:ramyavengadesan016@gmail.com)
+**Python Full Stack Developer &nbsp;|&nbsp; Technical Trainer &nbsp;|&nbsp; Data Analytics**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=white)](https://ramya-portfolio-alpha.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramya-vengadesan-45b98224a)
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RamyaVengadesan)
+Puducherry, India
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B6E4F?style=flat-square&logo=vercel&logoColor=white)](https://ramya-portfolio-alpha.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramya-vengadesan-45b98224a)
+[![Email](https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white)](mailto:ramyavengadesan016@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/RamyaVengadesan)
 
 </div>
 
-## About
+---
 
-Python Full Stack Developer and Associate Technical Development Trainer with hands-on experience in REST APIs, database-driven applications, data analytics and student mentoring. I build practical applications with **FastAPI, Flask, React and Angular**, and I train learners in Python, web development, SQL and BI tools.
+## 👩‍💻 About Me
 
-| | |
-|---|---|
-| **Current role** | Associate Technical Development Trainer at Balsam Creative Technology |
-| **Focus** | Full-stack web development, REST APIs, data analytics |
-| **Education** | Master of Computer Science, Pondicherry University (2026) |
-| **Exploring** | Machine Learning fundamentals, Generative AI |
-| **Open to** | Full-time roles, technical training, freelance projects |
+I'm a **Python Full Stack Developer** and **Associate Technical Development Trainer** from **Puducherry, India**. I love building practical web applications, and just as much, teaching others how to build them.
 
-## Technical Skills
+> 🐍 *"Good code solves the problem. Great code teaches the next person how it was solved."*
+
+- 👩‍🏫 Training students at **Balsam Creative Technology** in Python, web development, data analytics, digital marketing and programming fundamentals
+- 💻 Building full-stack apps with **FastAPI, Flask, React.js and Angular**
+- 🔌 Designing and integrating **REST APIs** backed by **MySQL**
+- 📊 Turning data into insights with **Pandas, NumPy, SQL, Power BI, Tableau and Excel**
+- 🤝 Mentoring students through project development, debugging and API integration
+- 🎓 **Master of Computer Science** graduate, Pondicherry University (2026)
+- 🌱 Exploring **Machine Learning fundamentals** and **Generative AI**
+
+---
+
+## 🛠️ Tech Stack
 
 <table>
 <tr>
-<td width="170"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,js,java,c,cpp&theme=dark" alt="Python, JavaScript, Java, C, C++" /></td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,react,angular,bootstrap,tailwind&theme=dark" alt="HTML, CSS, React, Angular, Bootstrap, Tailwind" /></td>
-</tr>
-<tr>
-<td><b>Backend and Database</b></td>
-<td><img src="https://skillicons.dev/icons?i=fastapi,flask,mysql&theme=dark" alt="FastAPI, Flask, MySQL" /></td>
-</tr>
-<tr>
-<td><b>Data Analytics and ML</b></td>
+<td><b>🐍 Languages</b></td>
 <td>
-<img src="https://img.shields.io/badge/Pandas-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
-<img src="https://img.shields.io/badge/NumPy-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
-<img src="https://img.shields.io/badge/Scikit--learn-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
-<img src="https://img.shields.io/badge/Power_BI-30363D?style=for-the-badge&labelColor=30363D" height="28" />
-<img src="https://img.shields.io/badge/Tableau-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
-<img src="https://img.shields.io/badge/Excel-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
+<img src="https://skillicons.dev/icons?i=python,js,java,c,cpp" />
 </td>
 </tr>
 <tr>
-<td><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,wordpress&theme=dark" alt="Git, GitHub, VS Code, Postman, WordPress" /></td>
+<td><b>🎨 Frontend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=html,css,react,angular,bootstrap,tailwind" />
+</td>
+</tr>
+<tr>
+<td><b>⚙️ Backend & APIs</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=flask,fastapi" />
+</td>
+</tr>
+<tr>
+<td><b>🗄️ Database</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mysql" />
+</td>
+</tr>
+<tr>
+<td><b>📊 Data & ML</b></td>
+<td>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&labelColor=150458" height="28" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&labelColor=013243" height="28" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&labelColor=F7931E" height="28" />
+<img src="https://img.shields.io/badge/Power_BI-B8860B?style=for-the-badge&labelColor=B8860B" height="28" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&labelColor=E97627" height="28" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&labelColor=217346" height="28" />
+</td>
+</tr>
+<tr>
+<td><b>📣 Digital Marketing</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=wordpress" />
+<img src="https://img.shields.io/badge/SEO-4285F4?style=flat-square" />
+<img src="https://img.shields.io/badge/Meta_Ads-0866FF?style=flat-square&logo=meta&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td><b>🧰 Tools</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</td>
 </tr>
 </table>
 
-## Selected Projects
+---
 
-| Project | Description | Stack |
-|---|---|---|
-| **3PL Logistics Management System** | Logistics platform covering shipments, live tracking, courier recommendation, invoicing, wallet and an admin dashboard. | Angular, FastAPI, MySQL, Leaflet.js |
-| **Student Performance Analytics** | Analysis of 1,044 student records to identify drivers of academic performance. Early-warning model with ROC-AUC 0.93, plus Excel and Power BI dashboards. | Python, Pandas, SQL, Power BI |
-| **Career Guidance Expert System** | Rule-based application that recommends career paths from education, skills and interests. | Python, Flask, JavaScript |
-| **[TechHub E-Learning Platform](https://github.com/RamyaVengadesan/techhub-e-learn)** | Learning site with 225 lessons, an in-browser code editor, 45 challenges, 8 projects and quizzes. | Flask, SQLite, JavaScript |
-| **[Pondy Cafe Billing System](https://github.com/RamyaVengadesan/pondy_cafe)** | Counter billing app with live stock limits, printable invoices and a sales dashboard. | PHP, MySQL, JavaScript |
-| **[PU Travel Hub](https://github.com/RamyaVengadesan/PU-Travel-Hub)** ([demo](https://ramyavengadesan.github.io/PU-Travel-Hub/)) | Responsive Puducherry travel guide with 148 places, filters, trip planner and budget tool. | HTML, CSS, JavaScript, FastAPI |
+## 🚀 Featured Projects
 
-More work on my [portfolio](https://ramya-portfolio-alpha.vercel.app/).
+| # | Project | What it does | Tech |
+|:-:|---|---|---|
+| 🚚 | **3PL Logistics Management System** | Full-stack logistics platform: shipments, live tracking, courier recommendation, invoices, wallet and admin dashboard | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white) |
+| 📊 | **Student Performance Analytics** | Analysed **1,044 student records** to find what drives grades; built an early-warning model (**ROC-AUC 0.93**) with Excel and Power BI dashboards | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) |
+| 🎯 | **Career Guidance Expert System** | Rule-based app that recommends career paths from education, skills and interests | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| 🎓 | **[TechHub E-Learning Platform](https://github.com/RamyaVengadesan/techhub-e-learn)** | W3Schools-style learning site: **225 lessons**, runnable "Try it yourself" editor, 45 challenges, 8 projects and quizzes | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| ☕ | **[Pondy Café Billing System](https://github.com/RamyaVengadesan/pondy_cafe)** | Counter billing app with live stock limits, printable invoices and a revenue / low-stock dashboard | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| 🌴 | **[PU Travel Hub](https://github.com/RamyaVengadesan/PU-Travel-Hub)** · [Live demo](https://ramyavengadesan.github.io/PU-Travel-Hub/) | Responsive Puducherry travel guide: **148 places**, filters, trip planner and budget tool | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
 
-## Experience
+<div align="center">
 
-| Period | Role | Organization |
-|---|---|---|
-| Jul 2026 – Present | **Associate Technical Development Trainer** | Balsam Creative Technology |
-| Dec 2025 – Apr 2026 | **Python Full Stack Developer (Intern)** | Femtosoft Technologies |
-| Jul 2024 – Dec 2025 | **Programming Mentor (Part-Time)** | Sri Kalki Computer |
-| Jul 2023 – Jan 2024 | **SEO and SMM Intern** | Li Creative Technologies |
+[**🌐 See all projects on my portfolio →**](https://ramya-portfolio-alpha.vercel.app/)
 
-**Highlights**
-- Deliver hands-on training in Python, SQL, Excel, Pandas, NumPy, Power BI, Tableau and React.js.
-- Contribute to internal full-stack application development across frontend, backend, APIs and databases.
-- Built Flask backend modules, REST APIs and database operations for a logistics application.
-- Mentor students through project development, debugging and API integration.
+</div>
 
-## Education and Certifications
+---
 
-| Qualification | Institution | Years | Score |
-|---|---|---|---|
+## 💼 Experience
+
+```text
+2026 ─────────────────────────────────────────────────────────────►
+ Jul 2026 – Present   Associate Technical Development Trainer  · Balsam Creative Technology
+ Dec 2025 – Apr 2026  Python Full Stack Developer (Intern)     · Femtosoft Technologies
+ Jul 2024 – Dec 2025  Programming Mentor (Part-Time)           · Sri Kalki Computer
+ Jul 2023 – Jan 2024  SEO & SMM Intern                         · Li Creative Technologies
+```
+
+<details>
+<summary><b>👩‍🏫 Associate Technical Development Trainer, Balsam Creative Technology</b> <i>(Jul 2026 – Present)</i></summary>
+
+- Deliver hands-on training in Python, web development, data analytics, digital marketing and programming fundamentals
+- Teach Python, SQL, Excel, Pandas, NumPy, Power BI, Tableau and React.js through exercises and projects
+- Guide students in project development, debugging, API integration and problem-solving
+- Contribute to internal full-stack application development across frontend, backend, APIs and databases
+
+</details>
+
+<details>
+<summary><b>💻 Python Full Stack Developer Intern, Femtosoft Technologies</b> <i>(Dec 2025 – Apr 2026)</i></summary>
+
+- Built backend functionality with Python, Flask and REST APIs
+- Worked on frontend-backend integration and database operations
+- Helped debug, test and ship features for a logistics application
+
+</details>
+
+<details>
+<summary><b>🧑‍🏫 Programming Mentor, Sri Kalki Computer</b> <i>(Jul 2024 – Dec 2025)</i></summary>
+
+- Trained students in Python, Java, C, C++ and web technologies
+- Delivered practical training in MS Office, HTML, CSS, JavaScript and Full Stack Development
+
+</details>
+
+<details>
+<summary><b>📈 SEO & SMM Intern, Li Creative Technologies</b> <i>(Jul 2023 – Jan 2024)</i></summary>
+
+- Keyword research, on-page SEO and website content optimisation
+- Backlink building to improve website visibility
+
+</details>
+
+---
+
+## 🎓 Education & Certifications
+
+| 🎓 Degree | 🏫 Institution | 📅 Years | 📈 Score |
+|---|---|---|:-:|
 | Master of Computer Science | Pondicherry University | 2024 – 2026 | 78% |
 | Bachelor of Computer Science | Bharathidasan Government College for Women | 2021 – 2024 | 84% |
 
-- Junior Software Developer, Java and Python (Navayuga Consultancy)
-- The Joy of Computing Using Python (NPTEL)
-- IoT Foundation Course, Gold Grade 81% (FutureSkills Prime)
-- Responsive Web Design, 300 hours (freeCodeCamp)
+**🏅 Certifications:**
+Junior Software Developer – Java & Python (Navayuga Consultancy) ·
+The Joy of Computing Using Python (NPTEL) ·
+IoT Foundation Course, Gold Grade 81% (FutureSkills Prime) ·
+Responsive Web Design, 300 hrs (freeCodeCamp)
 
-## Let's Connect
+---
+
+## 🎯 What I'm Looking For
+
+- 👩‍🏫 **Technical Trainer / Student Mentor** roles in Python, Full Stack Development and Data Analytics
+- 💻 **Full Stack Developer** roles (Python, FastAPI / Flask, React / Angular)
+- 🤝 Freelance builds, MVPs and technical training engagements
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+
+<img src="https://streak-stats.demolab.com?user=RamyaVengadesan&background=0B1F17&ring=D4AF37&fire=2ECC71&currStreakLabel=D4AF37&sideLabels=2ECC71&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=9AA5A0&hide_border=true" height="150" />
+
+</div>
+
+---
+
+## 📫 Let's Connect
 
 I'm open to full-time developer roles, technical training positions and freelance projects.
 
 | Email | Portfolio | LinkedIn |
 |:-:|:-:|:-:|
 | [ramyavengadesan016@gmail.com](mailto:ramyavengadesan016@gmail.com) | [ramya-portfolio-alpha.vercel.app](https://ramya-portfolio-alpha.vercel.app/) | [ramya-vengadesan](https://www.linkedin.com/in/ramya-vengadesan-45b98224a) |
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:3B434C,100:0D1117&section=footer&text=Thank%20you%20for%20visiting&fontColor=C9D1D9&fontSize=16&fontAlignY=50" alt="" width="100%" />
-
-</div>
