@@ -1,16 +1,14 @@
-<h1 align="center">Ramya Vengadesan</h1>
-<p align="center">
-  <b>Python Full Stack Developer &middot; Technical Trainer</b><br/>
-  Puducherry, India
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://ramya-portfolio-alpha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B6E4F?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ramya-vengadesan-45b98224a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ramyavengadesan016@gmail.com"><img src="https://img.shields.io/badge/Email-C9A227?style=flat-square&logo=gmail&logoColor=black" alt="Email" /></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0D1117,100:3B434C&text=RAMYA%20VENGADESAN&fontColor=F0F6FC&fontSize=38&fontAlignY=45&desc=Python%20Full%20Stack%20Developer%20%C2%B7%20Technical%20Trainer&descColor=C9D1D9&descSize=16&descAlignY=70" alt="Ramya Vengadesan" width="100%" />
 
----
+Puducherry, India &nbsp;|&nbsp; [ramyavengadesan016@gmail.com](mailto:ramyavengadesan016@gmail.com)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=white)](https://ramya-portfolio-alpha.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramya-vengadesan-45b98224a)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RamyaVengadesan)
+
+</div>
 
 ## About
 
@@ -42,12 +40,12 @@ Python Full Stack Developer and Associate Technical Development Trainer with han
 <tr>
 <td><b>Data Analytics and ML</b></td>
 <td>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&labelColor=150458&logoColor=white" height="28" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&labelColor=013243&logoColor=white" height="28" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&labelColor=F7931E&logoColor=white" height="28" />
-<img src="https://img.shields.io/badge/Power_BI-B8860B?style=for-the-badge&labelColor=B8860B" height="28" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&labelColor=E97627&logoColor=white" height="28" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&labelColor=217346&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Pandas-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/NumPy-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Scikit--learn-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Power_BI-30363D?style=for-the-badge&labelColor=30363D" height="28" />
+<img src="https://img.shields.io/badge/Tableau-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Excel-30363D?style=for-the-badge&labelColor=30363D&logoColor=white" height="28" />
 </td>
 </tr>
 <tr>
@@ -96,8 +94,16 @@ More work on my [portfolio](https://ramya-portfolio-alpha.vercel.app/).
 - IoT Foundation Course, Gold Grade 81% (FutureSkills Prime)
 - Responsive Web Design, 300 hours (freeCodeCamp)
 
-## Contact
+## Let's Connect
 
-- Email: [ramyavengadesan016@gmail.com](mailto:ramyavengadesan016@gmail.com)
-- LinkedIn: [linkedin.com/in/ramya-vengadesan-45b98224a](https://www.linkedin.com/in/ramya-vengadesan-45b98224a)
-- Portfolio: [ramya-portfolio-alpha.vercel.app](https://ramya-portfolio-alpha.vercel.app/)
+I'm open to full-time developer roles, technical training positions and freelance projects.
+
+| Email | Portfolio | LinkedIn |
+|:-:|:-:|:-:|
+| [ramyavengadesan016@gmail.com](mailto:ramyavengadesan016@gmail.com) | [ramya-portfolio-alpha.vercel.app](https://ramya-portfolio-alpha.vercel.app/) | [ramya-vengadesan](https://www.linkedin.com/in/ramya-vengadesan-45b98224a) |
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:3B434C,100:0D1117&section=footer&text=Thank%20you%20for%20visiting&fontColor=C9D1D9&fontSize=16&fontAlignY=50" alt="" width="100%" />
+
+</div>
