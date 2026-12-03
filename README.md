@@ -1,22 +1,22 @@
 <!-- Header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:6C3BFF,50:E83E8C,100:FF8A00&text=Ramya%20Vengadesan&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Python%20Full%20Stack%20Developer%20%7C%20Technical%20Trainer&descSize=20&descAlignY=60&animation=fadeIn" alt="Ramya Vengadesan banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:041F14,45:0B6E4F,100:C9A227&text=Ramya%20Vengadesan&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Python%20Full%20Stack%20Developer%20%7C%20Technical%20Trainer&descSize=20&descAlignY=60&animation=fadeIn" alt="Ramya Vengadesan banner" width="100%" />
 
 <a href="https://github.com/RamyaVengadesan">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=E83E8C&center=true&vCenter=true&width=720&lines=Hi+there!+I'm+Ramya+%F0%9F%91%8B;Python+Full+Stack+Developer+%F0%9F%90%8D;Technical+Trainer+%26+Student+Mentor+%F0%9F%91%A9%E2%80%8D%F0%9F%8F%AB;FastAPI+%7C+Flask+%7C+React+%7C+Angular+%E2%9A%A1;Data+Analytics+with+SQL%2C+Power+BI+%26+Tableau+%F0%9F%93%8A;Always+Learning%2C+Always+Building+%F0%9F%9A%80" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=D4AF37&center=true&vCenter=true&width=720&lines=Hi+there!+I'm+Ramya+%F0%9F%91%8B;Python+Full+Stack+Developer+%F0%9F%90%8D;Technical+Trainer+%26+Student+Mentor+%F0%9F%91%A9%E2%80%8D%F0%9F%8F%AB;FastAPI+%7C+Flask+%7C+React+%7C+Angular+%E2%9A%A1;Data+Analytics+with+SQL%2C+Power+BI+%26+Tableau+%F0%9F%93%8A;Always+Learning%2C+Always+Building+%F0%9F%9A%80" alt="Typing animation" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-6C3BFF?style=for-the-badge&logo=vercel&logoColor=white)](https://ramya-portfolio-alpha.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-0B6E4F?style=for-the-badge&logo=vercel&logoColor=white)](https://ramya-portfolio-alpha.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramya-vengadesan-45b98224a)
-[![Email](https://img.shields.io/badge/Email-E83E8C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramyavengadesan016@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RamyaVengadesan)
+[![Email](https://img.shields.io/badge/Email-D4AF37?style=for-the-badge&logo=gmail&logoColor=black)](mailto:ramyavengadesan016@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0B1F17?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RamyaVengadesan)
 
-![Profile Views](https://komarev.com/ghpvc/?username=RamyaVengadesan&label=Profile+Views&color=E83E8C&style=flat-square)
-![Location](https://img.shields.io/badge/📍_Puducherry-India-FF8A00?style=flat-square)
-![Status](https://img.shields.io/badge/Open_to-Full--time_%7C_Freelance_%7C_Training-2EA44F?style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=RamyaVengadesan&label=Profile+Views&color=D4AF37&style=flat-square)
+![Location](https://img.shields.io/badge/📍_Puducherry-India-C9A227?style=flat-square)
+![Status](https://img.shields.io/badge/Open_to-Full--time_%7C_Freelance_%7C_Training-0B6E4F?style=flat-square)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 I'm a **Python Full Stack Developer** and **Associate Technical Development Trainer** from **Puducherry, India**. I love building practical web applications, and just as much, teaching others how to build them.
 
-> 💬 *"Good code solves the problem. Great code teaches the next person how it was solved."*
+> 🐍 *"Good code solves the problem. Great code teaches the next person how it was solved."*
 
 - 👩‍🏫 Training students at **Balsam Creative Technology** in Python, web development, data analytics, digital marketing and programming fundamentals
 - 💻 Building full-stack apps with **FastAPI, Flask, React.js and Angular**
@@ -185,12 +185,12 @@ Responsive Web Design, 300 hrs (freeCodeCamp)
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=RamyaVengadesan&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamyaVengadesan&layout=compact&theme=radical&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=RamyaVengadesan&show_icons=true&hide_border=true&count_private=true&bg_color=0B1F17&title_color=D4AF37&icon_color=2ECC71&text_color=E6E6E6&border_color=C9A227" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamyaVengadesan&layout=compact&hide_border=true&bg_color=0B1F17&title_color=D4AF37&text_color=E6E6E6" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=RamyaVengadesan&theme=radical&hide_border=true" height="150" />
+<img src="https://streak-stats.demolab.com?user=RamyaVengadesan&background=0B1F17&ring=D4AF37&fire=2ECC71&currStreakLabel=D4AF37&sideLabels=2ECC71&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=9AA5A0&hide_border=true" height="150" />
 
 </div>
 
@@ -208,6 +208,6 @@ Responsive Web Design, 300 hrs (freeCodeCamp)
 
 ⭐ *Always learning, always building, always sharing knowledge.* ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:FF8A00,50:E83E8C,100:6C3BFF&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:C9A227,55:0B6E4F,100:041F14&section=footer" width="100%" />
 
 </div>
